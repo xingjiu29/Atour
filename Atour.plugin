@@ -3,7 +3,7 @@
 #!author = 杏九
 #!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/78/a0/5878a08c-7029-db0b-12f6-b578c6562680/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg
 #!tag = 去广告
-#loon_version = 3.5.3(1014)
+#!loon_version = 3.5.3(1014)
 
 [Argument]
 newUserGift = switch, true, tag = 首页-新人礼包, desc = 隐藏首页「新人礼包」模块
