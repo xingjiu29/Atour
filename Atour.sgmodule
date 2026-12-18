@@ -3,6 +3,7 @@
 #!author=杏九
 #homepage=https://github.com/xingjiu29/Atour
 #!category=去广告
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/78/a0/5878a08c-7029-db0b-12f6-b578c6562680/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg
 #!arguments=newUserGift:true,homeQuickEntry:true,homeBrand:true,homeRecommend:true,homeBottom:true,searchHotArea:true,memberTask:true,memberRights:true,memberPointHotel:true,memberPointMall:true
 #!arguments-desc=true 隐藏对应模块，false 恢复显示：\n• newUserGift：首页新人礼包\n• homeQuickEntry：首页快捷入口（签到/任务中心/企业专享/亚朵锦囊）\n• homeBrand：首页亚朵品牌\n• homeRecommend：首页推荐更多\n• homeBottom：首页底部入口（中国体验/企业服务）\n• searchHotArea：搜索页热门商圈\n• memberTask：会员页任务中心\n• memberRights：会员页权益精选\n• memberPointHotel：会员页积分换房\n• memberPointMall：会员页积分商城
 
